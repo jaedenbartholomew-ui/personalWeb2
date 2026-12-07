@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7e2df">
+  <title>Jaeden | Hobbies</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Allura&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <nav class="quick-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="hobbies.html" class="active">Hobbies</a></li>
+        <li><a href="about.html">About Me</a></li>
+        <li><button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">🌙 Dark</button></li>
+      </ul>
+    </nav>
+
+    <article class="card story paper">
+      <div class="inner-blush">
+        <h2>My Hobbies</h2>
+        <p>I have a few hobbies that I like to do in my free time.</p>
+
+        <!-- Feature 5: live search / filter -->
+        <label class="field-label" for="hobby-search">Search my hobbies</label>
+        <input id="hobby-search" class="text-input" type="search" placeholder="Type to filter…" autocomplete="off">
+        <p id="hobby-message" class="hobby-message" role="status"></p>
+
+        <ul id="hobby-list" class="hobby-list">
+          <li>Gaming</li>
+          <li>Art</li>
+          <li>Watching Movies &amp; TV Shows</li>
+          <li>Listening to Music</li>
+        </ul>
+
+        <!-- Feature 4: add / remove hobbies -->
+        <form id="hobby-form" class="hobby-form" novalidate>
+          <label class="field-label" for="hobby-input">Add a hobby</label>
+          <div class="form-row">
+            <input id="hobby-input" class="text-input" type="text" maxlength="30" placeholder="e.g. Drawing">
+            <button class="btn" type="submit">Add</button>
+          </div>
+          <p id="form-error" class="form-error" role="alert"></p>
+        </form>
+
+        <p class="signature">with love, me ♡</p>
+      </div>
+    </article>
+
+    <footer>made with love ♡ <span>© <span id="year"></span> Jaeden</span></footer>
+  </main>
+</body>
+</html>
