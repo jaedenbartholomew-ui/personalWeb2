@@ -46,8 +46,6 @@ personal-website/
 
 ## Reflection
 
-*(Replace this with your own words. This is a starting draft, about 190 words.)*
-
 For this assignment I added five JavaScript features to my personal website: a time-based welcome message, a dark mode toggle, a live clock, a form that adds and removes hobbies, and a live search box for my hobbies list. I used one external file, `js/script.js`, and kept each feature in its own function with comments.
 
 The biggest challenge was making the site work on every screen size. My old layout used absolute positioning, so content overlapped on phones. I rewrote it with CSS Grid and Flexbox. I also had to fix my project structure and a broken image path. Another challenge was making one script work on three pages, which I solved by checking that an element exists before using it.
